@@ -1,4 +1,4 @@
-# Wiring
+## Overview
 
 The pin mappings provided are for the required data pins for operation. Connect your display to the corresponding `TFT_` pins and your optional external SD reader to the corresponding `SD_` pins.
 
@@ -8,15 +8,17 @@ If you have an external SD reader you will need to hook it up to the `3V3(OUT)` 
 
 If you're using a RoundyPi you don't have to worry about any of this 😁
 
-## Raspberry Pi Pico and Clones
+## Pin Mappings
+
+### Raspberry Pi Pico and Clones
 
 <p align="center"><img src="https://raw.githubusercontent.com/FeralAI/MiSTer_tty2pico/feature/docs/arduino/docs/images/RaspberryPiPico_PinMapping.png" alt="tty2pico Raspberry Pi Pico Pin Mapping" height="600"></p>
 
-## Sparkfun Thing Plus RP2040
+### Sparkfun Thing Plus RP2040
 
 <p align="center"><img src="https://raw.githubusercontent.com/FeralAI/MiSTer_tty2pico/feature/docs/arduino/docs/images/SparkFunThingPlusRP2040_PinMapping.png" alt="tty2pico Raspberry Pi Pico Pin Mapping" height="600"></p>
 
-## Sparkfun Pro Micro RP2040
+### Sparkfun Pro Micro RP2040
 
 \**microSD unsupported at this time*
 
