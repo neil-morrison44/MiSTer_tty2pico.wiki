@@ -25,7 +25,7 @@ These commands are adapted from `tty2oled` and should be (mostly) compatible:
 | CMDTEST | Show system info and some test graphics | `CMDTEST` |
 | CMDTXT | Send text to the display | `CMDTXT,Can you see this?`<br>Not currently compatible with `tty2oled` command |
 
-### tty2pico Commands
+## tty2pico Commands
 
 These commands are specific to `tty2pico`:
 

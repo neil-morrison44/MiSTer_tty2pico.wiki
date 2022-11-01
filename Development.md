@@ -1,3 +1,5 @@
+## Overview
+
 The project is configured to use PlatformIO for development targeting the [Arduino-Pico](https://github.com/earlephilhower/arduino-pico) core.
 
 ### Dependencies
