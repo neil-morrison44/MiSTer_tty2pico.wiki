@@ -24,9 +24,9 @@ Each build is also preconfigured to use an external SPI-based SD reader if suppo
 
 ## Displays
 
-In theory tty2pico can support any SPI display controller the TFT_eSPI library supports, though each display requires some custom setup via `build_flags` and its own build in the PlatformIO environment. See the [PlatformIO Configuration](#platformio-configuration) section for more information.
+In theory tty2pico can support any SPI display controller the TFT_eSPI library supports, though each display requires some custom setup via `build_flags` and its own build in the PlatformIO environment. See the [[Development]] page for more information.
 
-The development focus is on the round GC9A01 based display, though manual build configurations are available for the following displays:
+Manual build configurations are available for the following displays:
 
 | Resolution | Tech | Module | Driver |
 | - | - | - | - |
@@ -48,10 +48,10 @@ See the `sdMode` option in [[Configuration]] all available options.
 
 The microSD SPI speed is displayed on the tty2pico startup screen and when the `CMDSHSYSHW` command is executed.
 
-> WARNING: Setting the SPI rate for your microSD reader too high can cause corruption to the SD card. Only use the higher rate OC mode with known working hardware, or you're willing to reformat your card if the OC mode fails.
+> WARNING: Setting the SPI rate for your microSD reader too high can cause corruption to files on the microSD card. Only use the higher rate `sdMode` options with known working hardware, or you're willing to reformat the card if it fails.
 
 ## MicroSD Cards
 
-microSD cards up to 128GB have been tested to work, though larger likely will as well. The recommended and supported file system format for SD is exFAT. This will allow near instant loading of the tty2pico device as USB Mass Storage, which then allows the rest of the tty2pico application to run smoothly.
+microSDXC cards up to 512GB have been tested to work. The recommended and supported file system format for SD is exFAT. This will allow near instant loading of the tty2pico device as USB Mass Storage, which then allows the rest of the tty2pico application to run smoothly.
 
 Using FAT32 from microSD does work, however it's not a supported format. The cluster size must be very large when formatting the card to ensure as little delay as possible when processing the 10's of thousands of SD reads it takes to mount a FAT volume, which the data transfer rate from SD will bottleneck. An 8GB card was tested by formatting as FAT32 with 32k cluster size and it worked "OK", as in took several seconds to show as a drive on the computer but overall worked fine.
