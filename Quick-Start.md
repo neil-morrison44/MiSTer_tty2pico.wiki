@@ -1,6 +1,6 @@
 ## Overview
 
-The quick start instructions assume the use of a RoundyPi, though most steps will be the same or very similar if using a Pico or another custom setup. Refer to the [Wiring Guide](https://github.com/neil-morrison44/MiSTer_tty2pico/wiki/Wiring-Guide) to connect any external hardware prior to following these steps.
+The quick start instructions assume the use of a RoundyPi, though most steps will be the same or very similar if using a Pico or another custom setup. Refer to the [Wiring Diagrams](https://github.com/neil-morrison44/MiSTer_tty2pico/wiki/Wiring-Diagrams) to connect any external hardware prior to following these steps.
 
 ## Install Firmware
 
