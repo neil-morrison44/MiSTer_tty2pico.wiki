@@ -23,4 +23,4 @@ tty2pico firmware releases target the following base hardware:
 
 The [RoundyPi](https://github.com/sbcshop/RoundyPi) module combines all three pieces of hardware on a single board, and is the recommended hardware for standard setups. Check out the [[Quick Start]] guide to get started.
 
-Several other board and display configurations are available for advanced setups, which are detailed in [[Hardware|Supported Hardware]].
+Several other board and display configurations are available for advanced setups, which are detailed in [[Supported Hardware]].

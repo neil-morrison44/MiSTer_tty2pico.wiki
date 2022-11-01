@@ -12,7 +12,7 @@ To install:
 
 That's it! tty2pico should display a startup screen with some system information. If running from flash, tty2pico will try to mount an existing flash partition first. This will preserve your data between firmware updates. If no FAT partition is present on the flash parition it will be automatically created and labeled `TTY2PICO` when mounted as a drive on a PC. If running from SD card make sure it's using exFAT format and you're set.
 
-If you'd like to build a custom setup take a look at the [[Hardware|Supported Hardware]] and [[Development]] pages for details.
+If you'd like to build a custom setup take a look at the [[Supported Hardware]] and [[Development]] pages for details.
 
 ## Transfer Images
 
