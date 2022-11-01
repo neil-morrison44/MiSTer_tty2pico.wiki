@@ -1,6 +1,7 @@
 🏠 [[Home]]  
 ⏱️ [[Quick Start]]  
-🛠️ [[Supported Hardware]] / 🪛 [[Wiring Diagrams]]  
+🛠️ [[Supported Hardware]]
+🪛 [[Wiring Diagrams]]  
 ⚙️ [[Configuration]]  
 🖼️ [[Image Files]]  
 🚩 [[Command List]]  
