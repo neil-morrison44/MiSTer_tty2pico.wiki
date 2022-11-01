@@ -4,6 +4,5 @@
 ⚙️ [[Configuration]]  
 🖼️ [[Image Files]]  
 🚩 [[Command List]]  
-🔥 [[Performance]]  
 😈 [[Development]]  
 🛣️ [[Roadmap]]  
