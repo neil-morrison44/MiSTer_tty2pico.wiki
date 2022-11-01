@@ -18,7 +18,7 @@ If you'd like to build a custom setup take a look at the [[Supported Hardware]] 
 
 The primary feature of tty2pico is displaying transparent PNG, GIF and animated GIF files when a new core or arcade game is loaded. The `/logos/` folder of your storage device (flash or microSD) will be searched for an image with the name of the core or arcade set name. Loading images is simple since your tty2pico device will show up as a flash drive on your computer. Just copy the images into the `/logos/` folder and you're set!
 
-If using a custom image set, refer to the MiSTer documentation for [Core Names](https://mister-devel.github.io/MkDocs_MiSTer/developer/corenames/) and [MRA Setnames](https://mister-devel.github.io/MkDocs_MiSTer/developer/mrasetnames/) for guidance on file naming. Note these lists are not complete since MiSTer is being updated constantly. If tty2pico doesn't find a the requested image, or the `missingCoreImage` from configuration, then the core or arcade set name will be displayed on the tty2pico screen.
+If using a custom image set, refer to the MiSTer documentation for [Core Names](https://mister-devel.github.io/MkDocs_MiSTer/developer/corenames/) and [MRA Setnames](https://mister-devel.github.io/MkDocs_MiSTer/developer/mrasetnames/) for guidance on file naming. Note these lists are not complete since MiSTer is being updated constantly. If tty2pico doesn't find the requested image, or the `missingCoreImage` from configuration, then the core or arcade set name will be displayed on the tty2pico screen.
 
 See the [[Image Files]] page for image specifications and optimization tips.
 
