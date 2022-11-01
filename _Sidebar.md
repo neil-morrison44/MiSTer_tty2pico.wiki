@@ -1,6 +1,6 @@
 🏠 [[Home]]  
 ⏱️ [[Quick Start]]  
-🛠️ [[Supported Hardware]]
+🛠️ [[Supported Hardware]]  
 🪛 [[Wiring Diagrams]]  
 ⚙️ [[Configuration]]  
 🖼️ [[Image Files]]  
