@@ -21,6 +21,6 @@ tty2pico firmware releases target the following base hardware:
 * 1.28inch Round 240x240 GC9A01 LCD Module
 * Optional SPI microSD reader and card
 
-The [RoundyPi](https://github.com/sbcshop/RoundyPi) module combines all three pieces of hardware on a single board, and is the recommended hardware for standard setups. Check out the [Quick Start](https://github.com/neil-morrison44/MiSTer_tty2pico/wiki/Quick-Start) guide to get started.
+The [RoundyPi](https://github.com/sbcshop/RoundyPi) module combines all three pieces of hardware on a single board, and is the recommended hardware for standard setups. Check out the [[Quick Start]] guide to get started.
 
-Several other board and display configurations are available for advanced setups, which are detailed in [Supported Hardware](https://github.com/neil-morrison44/MiSTer_tty2pico/wiki/Hardware).
+Several other board and display configurations are available for advanced setups, which are detailed in [[Hardware|Supported Hardware]].

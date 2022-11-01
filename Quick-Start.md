@@ -1,6 +1,6 @@
 ## Overview
 
-The quick start instructions assume the use of a RoundyPi, though most steps will be the same or very similar if using a Pico or another custom setup. Refer to the [Wiring Diagrams](https://github.com/neil-morrison44/MiSTer_tty2pico/wiki/Wiring-Diagrams) to connect any external hardware prior to following these steps.
+The quick start instructions assume the use of a RoundyPi, though most steps will be the same or very similar if using a Pico or another custom setup. Refer to the [[Wiring Diagrams]] to connect any external hardware prior to following these steps.
 
 ## Install Firmware
 
@@ -12,7 +12,7 @@ To install:
 
 That's it! tty2pico should display a startup screen with some system information. If running from flash, tty2pico will try to mount an existing flash partition first. This will preserve your data between firmware updates. If no FAT partition is present on the flash parition it will be automatically created and labeled `TTY2PICO` when mounted as a drive on a PC. If running from SD card make sure it's using exFAT format and you're set.
 
-If you'd like to build a custom setup take a look at the [Supported Hardware](https://github.com/neil-morrison44/MiSTer_tty2pico/wiki/Hardware) and [Development](https://github.com/neil-morrison44/MiSTer_tty2pico/wiki/Development) pages for details.
+If you'd like to build a custom setup take a look at the [[Hardware|Supported Hardware]] and [[Development]] pages for details.
 
 ## Transfer Images
 
@@ -20,11 +20,11 @@ The primary feature of tty2pico is displaying transparent PNG, GIF and animated 
 
 If using a custom image set, refer to the MiSTer documentation for [Core Names](https://mister-devel.github.io/MkDocs_MiSTer/developer/corenames/) and [MRA Setnames](https://mister-devel.github.io/MkDocs_MiSTer/developer/mrasetnames/) for guidance on file naming. Note these lists are not complete since MiSTer is being updated constantly. If tty2pico doesn't find a the requested image, or the `missingCoreImage` from configuration, then the core or arcade set name will be displayed on the tty2pico screen.
 
-For best results make sure your image files are the same resolution or smaller than the display. See the [Image Files](https://github.com/neil-morrison44/MiSTer_tty2pico/wiki/Image-Files) section of the wiki for image specifications and optimization tips.
+See the [[Image Files]] page for image specifications and optimization tips.
 
 ## (Optional) Edit Configuration
 
-On initial boot tty2pico will generate a `tty2pico.toml` config file at the root of your storage device if not already present. Here you can tune the default system and performance options of your setup. Refer to the [Configuration](https://github.com/neil-morrison44/MiSTer_tty2pico/wiki/Configuration) page for a complete list of options.
+On initial boot tty2pico will generate a `tty2pico.toml` config file at the root of your storage device if not already present. Here you can tune the default system and performance options of your setup. Refer to the [[Configuration]] page for a complete list of options.
 
 ## MiSTer Setup
 

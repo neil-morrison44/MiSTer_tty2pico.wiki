@@ -44,7 +44,7 @@ tty2pico supports SD readers via the SPI interface and defaults to a rate of 25M
 
 The integrated SD readers of the RoundyPi and the SparkFun Thing Plus RP2040 have been tested to work at a higher speed we'll call Max mode which will put them around the 44MHz mark. The external SD readers from Adafruit and Sparkfun are reported to run at this higher speed as well.
 
-See the `sdMode` option in [Configuration](https://github.com/neil-morrison44/MiSTer_tty2pico/wiki/Configuration) all available options.
+See the `sdMode` option in [[Configuration]] all available options.
 
 The microSD SPI speed is displayed on the tty2pico startup screen and when the `CMDSHSYSHW` command is executed.
 
